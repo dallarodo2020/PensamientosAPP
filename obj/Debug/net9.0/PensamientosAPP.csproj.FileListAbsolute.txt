@@ -1,0 +1,14 @@
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/bin/Debug/net9.0/PensamientosAPP
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/bin/Debug/net9.0/PensamientosAPP.deps.json
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/bin/Debug/net9.0/PensamientosAPP.runtimeconfig.json
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/bin/Debug/net9.0/PensamientosAPP.dll
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/bin/Debug/net9.0/PensamientosAPP.pdb
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.GeneratedMSBuildEditorConfig.editorconfig
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.AssemblyInfoInputs.cache
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.AssemblyInfo.cs
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.csproj.CoreCompileInputs.cache
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.dll
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/refint/PensamientosAPP.dll
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.pdb
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.genruntimeconfig.cache
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/ref/PensamientosAPP.dll
