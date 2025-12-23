@@ -12,3 +12,4 @@
 /home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.pdb
 /home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.genruntimeconfig.cache
 /home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/ref/PensamientosAPP.dll
+/home/rodolfo/Documentos/Curso de C/MicroProyecto/PensamientosAPP/obj/Debug/net9.0/PensamientosAPP.sourcelink.json
